@@ -49,7 +49,7 @@ Os modelos foram avaliados antes e após a otimização dos hiperparâmetros, ut
 A Regressão Logística foi selecionada como modelo final por apresentar os melhores resultados de Recall, F1-score e ROC-AUC após a otimização. Como o objetivo do projeto é identificar pedidos com risco de atraso, priorizou-se a capacidade de detectar corretamente os pedidos atrasados.
 
 ## Dashboard no Power BI
-<img src="dashboard/screenshots/dash.png" alt="Dashboard" width="400" />
+<img src="dashboard/screenshots/dash.png" alt="Dashboard" width="100%" />
 
 ## Principais Descobertas
 - O volume de pedidos diminui à medida que a distância de entrega aumenta;
